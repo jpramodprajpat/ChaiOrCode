@@ -1,0 +1,14 @@
+{
+  "name": "arjuna",
+  "version": "1.0.0",
+  "description": "this is basic backend ",
+  "main": "index.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "J Pramod Prajapat",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
